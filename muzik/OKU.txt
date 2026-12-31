@@ -1,0 +1,4 @@
+Bu klasore koydugun mp3, m4a, ogg ya da wav dosyalari oyunun menu ve antrenman muziklerine kendiliginden eklenir.
+Dosya adini "Sanatci - Sarki.mp3" bicimde yazarsan oyunda ikisi ayri gorunur.
+Bu site herkese acik: yalniz kendi yaptigin ya da kullanim izni olan muzikleri koy.
+liste.json dosyasini silme.
